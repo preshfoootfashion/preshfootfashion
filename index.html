@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<meta name="description" content="Shop stylish slippers, shoes and ready-to-wear fashion at PRESHFOOT&FASHION. Wear it, Work it, Own it.">
+<title>PRESHFOOT&FASHION | Wear it, Work it, Own it</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PRESHFOOT&FASHION">
+<meta property="og:title" content="PRESHFOOT&FASHION | Wear it, Work it, Own it">
+<meta property="og:description" content="Shop stylish slippers, shoes and ready-to-wear fashion. Ojodu, Lagos · Order on WhatsApp.">
+<meta property="og:url" content="https://preshfootfashion.netlify.app/">
+<meta property="og:image" content="https://preshfootfashion.netlify.app/images/colourful-gown-display.jpeg">
+<meta property="og:image:alt" content="Colourful statement gown on a gold mannequin">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--black:#101010;--gold:#c6a15b;--cream:#f7f3eb;--ink:#222;--muted:#777}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.topbar{background:var(--black);color:#e8d5ad;text-align:center;padding:9px 14px;font-size:11px;letter-spacing:1.6px}
+header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #eee}
+.nav{max-width:1180px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:Georgia,serif;font-size:20px;font-weight:bold;letter-spacing:1.5px}.brand span{color:var(--gold)}
+nav{display:flex;gap:24px;font-size:12px;text-transform:uppercase;letter-spacing:1px}
+nav a:hover{color:#a57b34}.menu{display:none;background:none;border:0;font-size:24px}
+.hero{background:linear-gradient(115deg,#111 0%,#24211d 62%,#4b3b25 100%);color:white;min-height:480px;display:flex;align-items:center}
+.hero-inner{max-width:1180px;width:100%;margin:auto;padding:70px 7%}
+.eyebrow{color:#dfc38c;font-size:11px;letter-spacing:3px;text-transform:uppercase}
+h1{font:normal clamp(42px,7vw,76px)/1.05 Georgia,serif;max-width:680px;margin:18px 0}
+h1 em{color:#d9b875;font-style:normal}.hero p{color:#e3dfd7;line-height:1.8;max-width:470px;font-size:15px}
+.btn{display:inline-block;background:var(--gold);color:#17130c;padding:14px 22px;border:0;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;font-weight:bold;margin-top:18px}
+.btn.outline{background:transparent;color:white;border:1px solid #c6a15b;margin-left:9px}
+.section{max-width:1180px;margin:auto;padding:72px 22px}.section-head{text-align:center;margin-bottom:34px}
+.kicker{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:#a17c3b}
+h2{font:normal clamp(30px,4vw,42px) Georgia,serif;margin:10px 0}
+.sub{color:var(--muted);font-size:14px;line-height:1.7}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.category{min-height:220px;background:linear-gradient(145deg,#27231d,#0f0f0f);color:white;padding:25px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.category:before{content:"";position:absolute;width:150px;height:150px;border:1px solid #b99a5d55;border-radius:50%;right:-35px;top:-30px}
+.category small{color:#d8bc82;letter-spacing:2px;text-transform:uppercase;font-size:9px}
+.category h3{font:normal 25px Georgia,serif;margin:9px 0}
+.category a{font-size:10px;letter-spacing:1.3px;text-transform:uppercase;color:#e4c98e}
+.shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product{border:1px solid #eee;background:white}
+.product-art{height:260px;background:#f5f0e7;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#8c754a;font:italic 19px Georgia,serif;text-align:center;padding:0}.product-art img{width:100%;height:100%;object-fit:cover;display:block}.product-info .price{font-size:11px;color:#9a783d;letter-spacing:1px;text-transform:uppercase;margin:0 0 12px}.brand-feature{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin-top:30px}.brand-feature img{width:100%;max-height:360px;object-fit:cover}.brand-feature p{line-height:1.8;color:#666;font-size:13px}
+.product-info{padding:17px}.product-info h3{font:normal 19px Georgia,serif;margin:0 0 7px}.product-info p{font-size:12px;color:var(--muted);margin:0 0 13px}
+.product-info .btn{margin:0;padding:11px 14px;font-size:9px}
+.note{background:var(--cream);padding:25px;text-align:center;font-size:13px;color:#5c5140;line-height:1.8;margin-top:24px}
+.about{background:#111;color:white}.about-inner{max-width:850px;margin:auto;text-align:center;padding:65px 22px}.about p{color:#d4d0c9;line-height:1.9;font-size:14px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.contact-panel{background:var(--cream);padding:30px}.contact-panel h3{font:normal 26px Georgia,serif;margin-top:0}
+footer{background:#0d0d0d;color:#eee;padding:35px 22px;text-align:center}
+footer .brand{font-size:18px}footer p{font-size:11px;color:#aaa;line-height:1.8}
+.float{position:fixed;right:18px;bottom:18px;background:#1e9d58;color:#fff;padding:14px 18px;border-radius:30px;font-size:12px;z-index:20;box-shadow:0 5px 18px #0003}
+@media(max-width:760px){nav{display:none;position:absolute;top:62px;left:0;right:0;background:white;padding:20px;flex-direction:column;border-bottom:1px solid #eee}.menu{display:block}.categories{grid-template-columns:repeat(2,1fr)}.shop-grid{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr}.hero{min-height:430px}.hero-inner{padding:55px 25px}}
+@media(max-width:430px){.categories{grid-template-columns:1fr 1fr}.category{min-height:175px;padding:17px}.category h3{font-size:21px}.shop-grid{grid-template-columns:1fr 1fr}.product-art{height:175px;font-size:15px}.product-info{padding:12px}.product-info h3{font-size:16px}.product-info .btn{padding:10px 9px;font-size:8px}.btn.outline{margin-left:0}.brand{font-size:16px}.brand-feature{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topbar">STYLE THAT SPEAKS • ORDERS OPEN • DELIVERY AVAILABLE</div>
+<header><div class="nav">
+  <a class="brand" href="#">PRESH<span>FOOT</span>&FASHION</a>
+  <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').style.display=document.querySelector('nav').style.display==='flex'?'none':'flex'">☰</button>
+  <nav><a href="#home">Home</a><a href="#collections">Collections</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+  <div class="eyebrow">Welcome to PRESHFOOT&FASHION</div>
+  <h1>Step out in <em>your style.</em></h1>
+  <p>Discover stylish footwear and easy-to-wear fashion, thoughtfully selected and made to help you show up with confidence.</p>
+  <a class="btn" href="#shop">Explore the shop</a><a class="btn outline" href="https://wa.me/2349115011382?text=Hello%20PRESHFOOT%26FASHION%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat with us</a>
+</div></section>
+
+<section class="section" id="collections">
+ <div class="section-head"><div class="kicker">Find your look</div><h2>Shop by collection</h2><p class="sub">A little something for every step and every occasion.</p></div>
+ <div class="categories">
+  <div class="category"><small>Everyday comfort</small><h3>Slippers</h3><a href="#shop">Explore collection →</a></div>
+  <div class="category"><small>Finish the look</small><h3>Shoes</h3><a href="#shop">Explore collection →</a></div>
+  <div class="category"><small>Ready when you are</small><h3>Ready-to-wear</h3><a href="#shop">Explore collection →</a></div>
+  <div class="category"><small>Made for you</small><h3>Made-to-order</h3><a href="#contact">Make an enquiry →</a></div>
+ </div>
+</section>
+
+<section class="section" id="shop" style="padding-top:20px">
+ <div class="section-head"><div class="kicker">The PFF edit</div><h2>Explore our shop</h2><p class="sub">Choose a collection below and message us for available styles, sizes and current prices.</p></div>
+ <div class="shop-grid">
+  <article class="product"><div class="product-art"><img src="images/black-buckle-clogs.jpeg" alt="Black buckle clogs"></div><div class="product-info"><h3>Black Buckle Clogs</h3><p>Bold everyday footwear.</p><div class="price">₦38,700</div><a class="btn" href="https://wa.me/2349115011382?text=Hello%2C%20I%20am%20interested%20in%20the%20black%20buckle%20clogs." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="product"><div class="product-art"><img src="images/brown-embossed-slippers.jpeg" alt="Brown embossed slide slippers"></div><div class="product-info"><h3>Hermès Brown Shiny Male Slippers</h3><p>Textured finish with a classic look.</p><div class="price">₦25,000</div><a class="btn" href="https://wa.me/2349115011382?text=Hello%2C%20I%20am%20interested%20in%20the%20brown%20embossed%20slides." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="product"><div class="product-art"><img src="images/brown-suede-olive-slippers.png" alt="Brown suede cut-out slippers with olive footbed"></div><div class="product-info"><h3>Brown Suede Cut-Out Slippers</h3><p>Soft brown suede-look straps with an olive-green footbed.</p><div class="price">₦25,000</div><a class="btn" href="https://wa.me/2349115011382?text=Hello%2C%20I%20am%20interested%20in%20the%20brown%20suede%20cut-out%20slippers." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="product"><div class="product-art"><img src="images/white-black-sandals.jpeg" alt="White sandals with black sole"></div><div class="product-info"><h3>White & Black Unisex Slippers</h3><p>Clean, elegant everyday style.</p><div class="price">₦22,600</div><a class="btn" href="https://wa.me/2349115011382?text=Hello%2C%20I%20am%20interested%20in%20the%20white%20statement%20sandals." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="product"><div class="product-art"><img src="images/rose-knot-slippers.jpeg" alt="Rose pink knot slippers"></div><div class="product-info"><h3>Burgundy Knot Slippers</h3><p>Soft colour with a stylish knot detail.</p><div class="price">₦20,000</div><a class="btn" href="https://wa.me/2349115011382?text=Hello%2C%20I%20am%20interested%20in%20the%20rose%20knot%20slippers." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="product"><div class="product-art"><img src="images/red-ankara-ready-to-wear.jpeg" alt="Red Ankara smocked dress on mannequin"></div><div class="product-info"><h3>Red Ankara Dress</h3><p>Statement sleeves and a smocked fit.</p><div class="price">₦18,000</div><a class="btn" href="https://wa.me/2349115011382?text=Hello%2C%20I%20am%20interested%20in%20the%20red%20Ankara%20dress." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="product"><div class="product-art"><img src="images/colourful-gown-display.jpeg" alt="Colourful statement gown on gold mannequin"></div><div class="product-info"><h3>Colour-Block Statement Gown</h3><p>A bold occasionwear look.</p><div class="price">₦18,000</div><a class="btn" href="https://wa.me/2349115011382?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20colourful%20statement%20gown." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+ </div>
+ <div class="note">These are selected catalogue photos. Message us to confirm current stock, available sizes, colours and prices before payment.</div>
+</section>
+
+<section class="about" id="about"><div class="about-inner"><div class="kicker">Our promise</div><h2>Wear it. Work it. Own it.</h2><p>At PRESHFOOT&FASHION, we believe personal style should feel effortless and confident. Explore footwear and fashion pieces for your everyday moments, special plans and everything in between.</p><div class="brand-feature"><img src="images/colourful-gown-display.jpeg" alt="PFF fashion display on a gold mannequin"><div><div class="kicker">The PFF style</div><h2>Made to stand out.</h2><p>From everyday footwear to standout fashion pieces, find styles that let you own your look.</p></div></div></div></section>
+
+<section class="section" id="contact"><div class="contact">
+ <div><div class="kicker">Let's get you styled</div><h2>Ready to order?</h2><p class="sub">Send us a message to check availability, confirm your size, ask about delivery or request a made-to-order outfit.</p><p><strong>Location:</strong> Ojodu, Lagos, Nigeria</p><p><strong>WhatsApp:</strong> 0911 501 1382</p></div>
+ <div class="contact-panel"><h3>Shop & pay</h3><p class="sub">You can browse and pay through our Paystack shop, or message us directly on WhatsApp for assistance.</p><a class="btn" href="https://paystack.shop/preshfootfashion" target="_blank" rel="noopener">Visit Paystack shop</a><br><a class="btn" style="background:#171717;color:#fff" href="https://wa.me/2349115011382?text=Hello%20PRESHFOOT%26FASHION%2C%20I%20am%20ready%20to%20order." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+</div></section>
+</main>
+<footer><div class="brand">PRESH<span style="color:#c6a15b">FOOT</span>&FASHION</div><p>Wear it, Work it, Own it.<br>Ojodu, Lagos, Nigeria · Nationwide enquiries welcome</p><p>© <span id="year"></span> PRESHFOOT&FASHION. All rights reserved.</p></footer>
+<a class="float" href="https://wa.me/2349115011382?text=Hello%20PRESHFOOT%26FASHION" target="_blank" rel="noopener">WhatsApp us</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
